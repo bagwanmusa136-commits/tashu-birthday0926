@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -173,4 +173,332 @@ Distance separates places, never hearts.
 <div class="card">
 <div style="font-size:60px">🎶 💗 🎶</div>
 <p>Every song feels more beautiful when it reminds me of you.</p>
-<p class="small">Press
+<p class="small">Press Play Music at the bottom of the screen.</p>
+</div>
+</section>
+
+<!-- 4. MEMORIES -->
+<section>
+<span class="pill">SURPRISE 04 · OUR MEMORIES</span>
+<h2>Our Beautiful Memories 📸</h2>
+<p>Every picture has a story, and every story has you.</p>
+<div class="gallery">
+<img src="assets/aasets/photo1.jpeg" alt="Our memory 1" onclick="showPhoto(this)">
+<img src="assets/aasets/photo2.jpeg" alt="Our memory 2" onclick="showPhoto(this)">
+<img src="assets/aasets/photo3.jpeg" alt="Our memory 3" onclick="showPhoto(this)">
+<img src="assets/aasets/photo4.jpeg" alt="Our memory 4" onclick="showPhoto(this)">
+<img src="assets/aasets/photo5.jpeg" alt="Our memory 5" onclick="showPhoto(this)">
+</div>
+</section>
+
+<!-- 5. OPEN WHEN LETTERS -->
+<section>
+<span class="pill">SURPRISE 05 · OPEN WHEN...</span>
+<h2>Little Letters For You 💌</h2>
+<p class="sub">Choose an envelope whenever you need a little love.</p>
+<div class="envelopes">
+<button onclick="openLetter(0)">💌 Open when you miss me</button>
+<button onclick="openLetter(1)">🌧️ Open when you're sad</button>
+<button onclick="openLetter(2)">🌙 Open when you can't sleep</button>
+<button onclick="openLetter(3)">🤍 Open when you need a hug</button>
+</div>
+<div id="letterReveal" class="reveal"></div>
+</section>
+
+<!-- 6. REASONS -->
+<section>
+<span class="pill">SURPRISE 06 · REASONS I LOVE YOU</span>
+<h2>Why You're So Special ❤️</h2>
+<div class="card">
+<div class="reason" id="reasonText">
+Your smile makes my world beautiful. 🌸
+</div>
+<button onclick="nextReason()">Give Me Another Reason 💕</button>
+</div>
+</section>
+
+<!-- 7. VIRTUAL HUG -->
+<section>
+<span class="pill">SURPRISE 07 · A HUG FROM ME</span>
+<h2>Your Virtual Hug 🫂</h2>
+<div class="card">
+<div style="font-size:85px">🤗</div>
+<p class="sub">
+I wish I could hug you in person today.
+Until that day, here's the biggest virtual hug!
+</p>
+<button onclick="virtualHug()">Tap To Receive Your Hug 🤗</button>
+<p id="hugMessage"></p>
+</div>
+</section>
+
+<!-- 8. SECRET LETTER -->
+<section>
+<span class="pill">SURPRISE 08 · A SECRET MESSAGE</span>
+<h2>Something Just For You 🔐</h2>
+<div class="card">
+<p>Enter your secret password to unlock my letter.</p>
+<input id="password" type="password" placeholder="Enter password">
+<br>
+<button onclick="unlockSecret()">Unlock My Letter ❤️</button>
+<div id="secretMessage" class="reveal">
+My Tashu, no matter how far apart we are,
+I choose you in every little moment.
+I hope you always feel loved, valued and celebrated.
+Happy Birthday, my favourite person.
+<br><br>
+Forever yours,<br><strong>Musaib ❤️</strong>
+</div>
+<p class="small">Hint: The password is TASHU.</p>
+</div>
+</section>
+
+<!-- 9. MAKE A WISH -->
+<section>
+<span class="pill">SURPRISE 09 · WISH UPON A STAR</span>
+<h2>Make A Wish 🌌</h2>
+<div class="card">
+<div style="font-size:65px">🌠</div>
+<p>Write a birthday wish and send it to the stars.</p>
+<input id="wishInput" type="text" maxlength="120" placeholder="My birthday wish is...">
+<br>
+<button onclick="sendWish()">Send My Wish ✨</button>
+<p id="wishOutput"></p>
+</div>
+</section>
+
+<!-- 10. FINAL SURPRISE -->
+<section>
+<span class="pill">SURPRISE 10 · ONE LAST SURPRISE</span>
+<div class="card">
+<div class="final-heart">❤️</div>
+<h2>One Last Thing, Tashu</h2>
+<p class="sub">
+If I could make one birthday wish today,
+it would be to celebrate every birthday beside you.
+Not through a screen, but holding your hand.
+</p>
+<button onclick="finalSurprise()">Open Your Final Surprise 💍</button>
+<div id="finalMessage" class="reveal">
+Happy Birthday, my Tashu! ❤️🥹
+<br><br>
+You are loved more than these words can ever explain.
+Until I can hug you in person, accept a million hugs from here.
+<br><br>
+I love you. Always.
+<br><br>
+<strong>Forever yours,<br>Musaib ❤️</strong>
+</div>
+</div>
+</section>
+
+<!-- ORIGINAL LOVE LETTER -->
+<section>
+<span class="pill">A MESSAGE FROM MY HEART</span>
+<h2>A Letter From Musaib 💌</h2>
+<div class="letter">
+My dearest Tashu,
+<br><br>
+Happy Birthday, my love! ❤️
+I wish I could be there beside you today.
+I wish I could see your beautiful smile,
+give you flowers and hold your hand.
+<br><br>
+Sometimes distance feels difficult,
+especially on special days like this.
+But no matter how many kilometres
+separate us, you will always have
+a special place in my heart.
+<br><br>
+Thank you for being part of my life.
+Thank you for the smiles, the memories,
+the little moments and everything
+that makes you special.
+<br><br>
+I hope this new year brings you
+happiness, success, peace and all
+the beautiful things you deserve.
+<br><br>
+One day, I don't want to celebrate
+your birthday through a screen.
+I want to be there, right beside you.
+<br><br>
+Until that day, remember that
+someone is always cheering for you.
+<br><br>
+I LOVE YOU, TASHU! ❤️
+<br><br>
+Forever yours,<br>
+<strong>Musaib ❤️</strong>
+</div>
+</section>
+
+</div>
+
+<footer>
+Made with endless love by Musaib ❤️
+<br>Happy Birthday Tashu!
+</footer>
+
+<!-- YOUR EXISTING MUSIC FILE -->
+<audio id="song" loop preload="auto">
+<source src="assets/aasets/Audio%20mp3.mpeg" type="audio/mpeg">
+</audio>
+
+<div class="music">
+<button onclick="toggleMusic()" id="musicBtn">♫ Play Music</button>
+</div>
+
+<!-- PHOTO POPUP -->
+<div id="photoModal" onclick="closePhoto()">
+<button onclick="closePhoto()">Close ✕</button>
+<img id="largePhoto" alt="Our memory">
+</div>
+
+<script>
+
+const letters = [
+"If you're missing me, look up at the same sky. Somewhere under it, I'm thinking of you too. Distance is only a space between places — it doesn't change where you live in my heart. ❤️",
+
+"Hey my Tashu, take a slow breath. You don't have to solve everything right now. You deserve happiness, peace and all the gentleness in the world. I'm always cheering for you. 🤍",
+
+"I hope your mind feels calm and your dreams are sweet. Imagine me saying goodnight and reminding you that tomorrow is another chance for beautiful things. 🌙",
+
+"Close your eyes and imagine my arms around you. A long, warm hug, no rushing, no distance — just you and me. Sending it until I can give you the real one. 🫂"
+];
+
+const reasons = [
+"Your smile makes my world beautiful. 🌸",
+"You make ordinary moments magical. 🦋",
+"You are my favourite thought. 🌙",
+"You make me feel lucky every day. 💕",
+"There is nobody quite like you. ❤️",
+"Your happiness matters so much to me. 🌷",
+"You make my days brighter. ☀️",
+"I love dreaming about our future together. 💗",
+"Your voice is one of my favourite sounds. 🎶",
+"You make me want to become a better person. ✨",
+"I admire your strength and kindness. 🌟",
+"Every little memory with you is special. 💞"
+];
+
+let reasonIndex = 0;
+
+function openSurprise(){
+document.getElementById("surprise").classList.remove("hidden");
+document.getElementById("surprise").scrollIntoView({behavior:"smooth"});
+hearts(30);
+}
+
+function blowCandles(){
+document.getElementById("cake").innerHTML="🍰";
+document.getElementById("cakeWish").innerHTML=
+"✨ May all your dreams come true, my Tashu! ❤️";
+hearts(35);
+}
+
+function openLetter(index){
+const box=document.getElementById("letterReveal");
+box.innerHTML=letters[index];
+box.classList.add("show");
+}
+
+function nextReason(){
+reasonIndex=(reasonIndex+1)%reasons.length;
+document.getElementById("reasonText").innerHTML=reasons[reasonIndex];
+hearts(5);
+}
+
+function virtualHug(){
+document.getElementById("hugMessage").innerHTML=
+"BIG HUGGG! 🤗❤️ Imagine me holding you close. Sending you a million kisses and all my love!";
+hearts(35);
+}
+
+function unlockSecret(){
+const entered=document.getElementById("password").value.trim().toUpperCase();
+const secret=document.getElementById("secretMessage");
+
+if(entered==="TASHU"){
+secret.classList.add("show");
+hearts(20);
+}else{
+alert("Wrong password, my love! Try again 💗");
+}
+}
+
+function sendWish(){
+const input=document.getElementById("wishInput");
+const wish=input.value.trim();
+
+if(!wish){
+document.getElementById("wishOutput").innerHTML=
+"Write your birthday wish first, birthday girl! ✨";
+return;
+}
+
+document.getElementById("wishOutput").innerHTML=
+"🌠 Your wish is flying to the stars: <br><strong>"+escapeHTML(wish)+"</strong> ❤️";
+
+input.value="";
+hearts(40);
+}
+
+function escapeHTML(text){
+return text.replace(/[&<>"']/g,function(char){
+return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char];
+});
+}
+
+function finalSurprise(){
+document.getElementById("finalMessage").classList.add("show");
+hearts(60);
+}
+
+function showPhoto(img){
+document.getElementById("largePhoto").src=img.src;
+document.getElementById("photoModal").style.display="flex";
+}
+
+function closePhoto(){
+document.getElementById("photoModal").style.display="none";
+}
+
+function hearts(count){
+const symbols=["❤️","💗","💕","🦋","🌸","✨","💜"];
+
+for(let i=0;i<count;i++){
+let h=document.createElement("div");
+h.className="float";
+h.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*25)+"px";
+h.style.animationDuration=(4+Math.random()*5)+"s";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),9000);
+}
+}
+
+function toggleMusic(){
+const song=document.getElementById("song");
+const btn=document.getElementById("musicBtn");
+
+if(song.paused){
+song.play().then(()=>{
+btn.innerHTML="♫ Pause Music";
+}).catch(()=>{
+btn.innerHTML="Tap to retry music";
+});
+}else{
+song.pause();
+btn.innerHTML="♫ Play Music";
+}
+}
+
+document.addEventListener("keydown",function(event){
+if(event.key==="Escape")closePhoto();
+});
+
+</script>
+</body>
+</html>
