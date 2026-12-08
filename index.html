@@ -1,37 +1,504 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-\<html lang="en"> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1.0"> \<title>Happy Birthday Tashu ❤️\</title>
+<title>For My Tashu ❤️</title>
 
-\<style> \*{margin:0;padding:0;box-sizing\:border-box} body{ font-family\:Georgia,serif; background\:linear-gradient(135deg,#ffe0eb,#f5d9ff,#fff0e6); color:#8b3158; text-align\:center; overflow-x\:hidden; } .hero{ min-height:100vh; display\:flex; flex-direction\:column; justify-content\:center; align-items\:center; padding:25px; } h1{ font-size\:clamp(55px,12vw,100px); color:#d63384; text-shadow:0 5px 20px #ff9cbd; } h2{font-size:32px;margin-bottom:20px} p{font-size:19px;line-height:1.8;margin:15px auto;max-width:650px} button{ padding:15px 30px; border\:none; border-radius:30px; background:#ff5795; color\:white; font-size:18px; cursor\:pointer; margin:20px; box-shadow:0 5px 20px #ff9cbd; } section{padding:75px 20px;min-height:65vh} .hidden{display\:none} .heart{ position\:fixed; bottom:-30px; animation\:float 7s linear infinite; pointer-events\:none; } @keyframes float{ to{transform\:translateY(-110vh) rotate(360deg);opacity:0} } .gallery{ display\:flex; justify-content\:center; flex-wrap\:wrap; gap:20px; margin-top:30px; } .gallery img{ width:230px; height:280px; object-fit\:cover; border:9px solid white; border-radius:15px; box-shadow:0 5px 20px #d67a9c; } .card{ background:#ffffffb9; padding:35px; border-radius:25px; max-width:750px; margin:25px auto; box-shadow:0 5px 25px #eaa5c5; } .big{font-size:75px} footer{padding:30px} \</style>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-\</head>
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg,#ffe0ec,#eadcff,#fff0f5);
+    color: #87365d;
+    text-align: center;
+    overflow-x: hidden;
+}
 
-\<body>
+button {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 40px;
+    background: linear-gradient(45deg,#ff4f91,#d45bcb);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 5px 25px #d45bcb55;
+    transition: .3s;
+}
 
-\<div class="hero">
-\<p>✨ A little surprise for someone special ✨\</p>
-\<h1>Tashu ❤️\</h1>
-\<h2>Today is all about YOU!\</h2>
-\<p>Someone very beautiful was born today...\</p>
-\<button onclick="openSurprise()">Open Your Surprise 💗\</button>
-\</div>
+button:hover {
+    transform: scale(1.08);
+}
 
-\<div id="surprise" class="hidden">
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
 
-\<section> \<div class="card"> \<div class="big">🎂\</div> \<h2>Happy Birthday My Tashu!\</h2> \<p> Today is your special day. I wish I could be beside you, hold your hand and celebrate with you. Even though distance separates us, my heart is always with you. \</p> \<button onclick="makeWish()">Make A Wish 🕯️\</button> \<p id="wish">\</p> \</div> \</section>
+.hero h1 {
+    font-size: clamp(65px,13vw,110px);
+    color: #e83e83;
+    text-shadow: 0 0 30px #ff8fbd;
+    animation: glow 3s infinite alternate;
+}
 
-\<section> \<h2>Our Beautiful Memories 📸\</h2> \<p>Every picture has a story, and every story has you.\</p> \<div class="gallery"> \<img src="assets/photo1.jpg" alt="Memory 1"> \<img src="assets/photo2.jpg" alt="Memory 2"> \<img src="assets/photo3.jpg" alt="Memory 3"> \</div> \</section>
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff9ec6; }
+    to { text-shadow: 0 0 35px #ff4f91; }
+}
 
-\<section> \<h2>Reasons Why I Love You 💕\</h2> \<div class="card"> \<p>🌸 Your smile makes my day beautiful.\</p> \<p>🦋 You make ordinary moments special.\</p> \<p>❤️ You are my favourite person.\</p> \<p>🌙 You make my world brighter.\</p> \<p>💗 You are simply irreplaceable.\</p> \</div> \</section>
+.hero p {
+    font-size: 20px;
+    margin: 15px;
+    line-height: 1.7;
+}
 
-\<section> \<h2>A Letter From My Heart 💌\</h2> \<div class="card"> \<p>My dearest Tashu,\</p> \<p> Happy Birthday, my love! I wish I could be there with you today. I wish I could see your beautiful smile, give you flowers, hold your hand and make this day unforgettable. \</p> \<p> Distance is difficult, but it will never change how special you are to me. Thank you for being part of my life. I hope your dreams come true and your smile never fades. \</p> \<p> I promise to keep supporting you, caring for you and making beautiful memories together. \</p> \<p> One day, I hope we won't need screens to celebrate special moments together. \</p> \<h2>Forever Yours,\</h2> \<h2>Musaib ❤️\</h2> \</div> \</section>
+section {
+    padding: 90px 20px;
+    min-height: 65vh;
+}
 
-\<section> \<div class="card"> \<div class="big">🦋❤️\</div> \<h2>One Last Surprise!\</h2> \<p> Even though I cannot hug you today, close your eyes and imagine the biggest hug from me. \</p> \<button onclick="finalSurprise()">Click For A Hug 🤗\</button> \<h2 id="final">\</h2> \</div> \</section>
+h2 {
+    font-size: clamp(30px,6vw,45px);
+    color: #d63384;
+    margin-bottom: 25px;
+}
 
-\</div>
+p {
+    font-size: 19px;
+    line-height: 1.8;
+}
 
-\<footer>Made with endless love by Musaib ❤️\</footer>
+.hidden {
+    display: none !important;
+}
 
-\<script> function openSurprise(){ document.getElementById("surprise").classList.remove("hidden"); document.getElementById("surprise").scrollIntoView({behavior:"smooth"}); hearts(); } function makeWish(){ document.getElementById("wish").innerHTML= "May all your dreams come true, my Tashu! ❤️✨"; hearts(); } function finalSurprise(){ document.getElementById("final").innerHTML= "I LOVE YOU TASHU! ❤️🥹 Sending you a million hugs!"; hearts(); } function hearts(){ for(let i=0;i<25;i++){ let h=document.createElement("div"); h.className="heart"; h.innerHTML=["❤️","💗","💕","🦋","✨"][Math.floor(Math.random()\*5)]; h.style.left=Math.random()\*100+"vw"; h.style.fontSize=(20+Math.random()\*25)+"px"; h.style.animationDuration=(4+Math.random()\*4)+"s"; document.body.appendChild(h); setTimeout(()=>h.remove(),8000); } } \</script>
+.card {
+    background: #ffffffc9;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px #c66a9b25;
+    backdrop-filter: blur(10px);
+}
 
-\</body> \</html>
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 6px solid white;
+    box-shadow: 0 8px 25px #b95a8b44;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.cake {
+    font-size: 100px;
+    margin: 25px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-15px); }
+}
+
+.letter {
+    background: #fffafc;
+    padding: 35px;
+    border-radius: 20px;
+    line-height: 2;
+    font-size: 19px;
+    max-width: 750px;
+    margin: auto;
+    box-shadow: 0 10px 35px #c66a9b30;
+}
+
+.final-heart {
+    font-size: 100px;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+.float {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    animation: rise 8s linear forwards;
+    z-index: 10;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.music {
+    position: fixed;
+    bottom: 20px;
+    right: 15px;
+    z-index: 20;
+}
+
+.music button {
+    font-size: 14px;
+    padding: 13px 18px;
+}
+
+footer {
+    padding: 35px;
+}
+
+@media(max-width:650px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .gallery img {
+        height: 350px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    section {
+        padding: 65px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+
+<div class="hero">
+
+<p>✨ A beautiful soul was born today ✨</p>
+
+<h1>Tashu ❤️</h1>
+
+<p>
+Today is not an ordinary day...<br>
+It's the birthday of my favourite person.
+</p>
+
+<button onclick="openSurprise()">
+Open Your Surprise 💗
+</button>
+
+<p>Made with love by Musaib</p>
+
+</div>
+
+<!-- SURPRISE CONTENT -->
+
+<div id="surprise" class="hidden">
+
+<section>
+
+<div class="card">
+
+<div class="cake">🎂</div>
+
+<h2>Happy Birthday My Tashu!</h2>
+
+<p>
+If I could make one wish today,
+it would be to be beside you,
+hold your hand and celebrate this beautiful day.
+</p>
+
+<p>
+Even though we are far apart,
+my heart is always with you.
+</p>
+
+<button onclick="blowCandles()">
+Blow Your Candles 🕯️
+</button>
+
+<p id="wish"></p>
+
+</div>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section>
+
+<h2>Our Beautiful Memories 📸</h2>
+
+<p>Every picture has a story, and every story has you.</p>
+
+<div class="gallery">
+
+<img src="assets/photo1.jpg"
+alt="Our memory 1"
+onerror="this.alt='Please check photo1.jpg in assets folder'">
+
+<img src="assets/photo2.jpg"
+alt="Our memory 2"
+onerror="this.alt='Please check photo2.jpg in assets folder'">
+
+<img src="assets/photo3.jpg"
+alt="Our memory 3"
+onerror="this.alt='Please check photo3.jpg in assets folder'">
+
+</div>
+
+</section>
+
+<!-- REASONS -->
+
+<section>
+
+<h2>Why You're So Special ❤️</h2>
+
+<div class="card">
+
+<p>🌸 Your smile makes my world beautiful.</p>
+
+<p>🦋 You make ordinary moments magical.</p>
+
+<p>🌙 You are my favourite thought.</p>
+
+<p>💕 You make me feel lucky every day.</p>
+
+<p>❤️ There is nobody quite like you.</p>
+
+</div>
+
+</section>
+
+<!-- LOVE LETTER -->
+
+<section>
+
+<h2>A Letter From My Heart 💌</h2>
+
+<div class="letter">
+
+My dearest Tashu,
+
+<br><br>
+
+Happy Birthday, my love! ❤️
+
+I wish I could be there beside you today.
+I wish I could see your beautiful smile,
+give you flowers and hold your hand.
+
+<br><br>
+
+Sometimes distance feels difficult,
+especially on special days like this.
+But no matter how many kilometres
+separate us, you will always have
+a special place in my heart.
+
+<br><br>
+
+Thank you for being part of my life.
+Thank you for the smiles, the memories,
+the little moments and everything
+that makes you special.
+
+<br><br>
+
+I hope this new year brings you
+happiness, success, peace and all
+the beautiful things you deserve.
+
+<br><br>
+
+One day, I don't want to celebrate
+your birthday through a screen.
+I want to be there, right beside you.
+
+<br><br>
+
+Until that day, remember that
+someone is always cheering for you.
+
+<br><br>
+
+I LOVE YOU, TASHU! ❤️
+
+<br><br>
+
+Forever yours,<br>
+<strong>Musaib ❤️</strong>
+
+</div>
+
+</section>
+
+<!-- FINAL SURPRISE -->
+
+<section>
+
+<div class="card">
+
+<div class="final-heart">❤️</div>
+
+<h2>One Last Surprise</h2>
+
+<p>
+Close your eyes for a moment.
+Imagine the biggest birthday hug from me.
+</p>
+
+<button onclick="finalSurprise()">
+Click For Your Hug 🤗
+</button>
+
+<h2 id="final"></h2>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+Made with endless love by Musaib ❤️
+<br>
+Happy Birthday Tashu!
+</footer>
+
+<!-- MUSIC -->
+
+<audio id="song" loop preload="auto">
+<source src="assets/dooraan-dooraan.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music">
+<button onclick="toggleMusic()" id="musicBtn">
+♫ Play Music
+</button>
+</div>
+
+<script>
+
+function openSurprise() {
+
+document.getElementById("surprise")
+.classList.remove("hidden");
+
+document.getElementById("surprise")
+.scrollIntoView({behavior:"smooth"});
+
+hearts(30);
+
+}
+
+function blowCandles() {
+
+document.querySelector(".cake").innerHTML = "🍰";
+
+document.getElementById("wish").innerHTML =
+"✨ May all your dreams come true, my Tashu! ❤️";
+
+hearts(30);
+
+}
+
+function finalSurprise() {
+
+document.getElementById("final").innerHTML =
+"I LOVE YOU TASHU! ❤️🥹<br>Sending you a million hugs!";
+
+hearts(50);
+
+}
+
+function hearts(count) {
+
+const symbols = ["❤️","💗","💕","🦋","🌸","✨"];
+
+for(let i=0;i<count;i++) {
+
+let h = document.createElement("div");
+
+h.className = "float";
+
+h.innerHTML =
+symbols[Math.floor(Math.random()*symbols.length)];
+
+h.style.left = Math.random()*100+"vw";
+
+h.style.fontSize =
+(20+Math.random()*25)+"px";
+
+h.style.animationDuration =
+(4+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),9000);
+
+}
+
+}
+
+function toggleMusic() {
+
+const song = document.getElementById("song");
+const btn = document.getElementById("musicBtn");
+
+if(song.paused) {
+
+song.play().then(()=>{
+btn.innerHTML = "♫ Pause Music";
+}).catch(()=>{
+btn.innerHTML = "Music unavailable";
+});
+
+} else {
+
+song.pause();
+btn.innerHTML = "♫ Play Music";
+
+}
+
+}
+
+setInterval(()=>hearts(2),2000);
+
+</script>
+
+</body>
+</html>
