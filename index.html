@@ -1,200 +1,119 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="theme-color" content="#1b102d">
 <title>For My Tashu ❤️</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Georgia,serif;
+background:linear-gradient(135deg,#160e29,#38204d,#241331);
+color:#fff0f7;text-align:center;overflow-x:hidden
 }
-
-body {
-    font-family: Georgia, serif;
-    background: linear-gradient(135deg,#ffe0ec,#eadcff,#fff0f5);
-    color: #87365d;
-    text-align: center;
-    overflow-x: hidden;
+body:before{
+content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),
+radial-gradient(1px 1px at 100px 80px,#fff,transparent),
+radial-gradient(2px 2px at 200px 150px,#fff,transparent);
+background-size:250px 200px;opacity:.5
 }
-
-button {
-    border: none;
-    padding: 15px 30px;
-    border-radius: 40px;
-    background: linear-gradient(45deg,#ff4f91,#d45bcb);
-    color: white;
-    font-size: 17px;
-    cursor: pointer;
-    box-shadow: 0 5px 25px #d45bcb55;
-    transition: .3s;
+button{
+border:none;padding:14px 25px;border-radius:40px;
+background:linear-gradient(45deg,#ff4f91,#b65be0);
+color:white;font-size:16px;cursor:pointer;
+box-shadow:0 5px 25px #d45bcb55;transition:.3s;margin:8px
 }
-
-button:hover {
-    transform: scale(1.08);
+button:hover{transform:scale(1.06)}
+input{
+padding:13px 17px;border-radius:30px;border:1px solid #ffffff55;
+background:#ffffff15;color:white;font-size:16px;
+width:min(90%,330px);text-align:center;margin:10px
 }
-
-.hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 25px;
+input::placeholder{color:#e9c9e0}
+.hero{
+min-height:100vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;padding:25px
 }
-
-.hero h1 {
-    font-size: clamp(65px,13vw,110px);
-    color: #e83e83;
-    text-shadow: 0 0 30px #ff8fbd;
-    animation: glow 3s infinite alternate;
+.hero h1{
+font-size:clamp(65px,13vw,110px);color:#ff8cbd;
+text-shadow:0 0 30px #ff8fbd;animation:glow 3s infinite alternate
 }
-
-@keyframes glow {
-    from { text-shadow: 0 0 10px #ff9ec6; }
-    to { text-shadow: 0 0 35px #ff4f91; }
+@keyframes glow{
+to{text-shadow:0 0 45px #ff4f91,0 0 75px #c77aff}
 }
-
-.hero p {
-    font-size: 20px;
-    margin: 15px;
-    line-height: 1.7;
+.hero p{font-size:19px;margin:15px;line-height:1.8}
+section{padding:75px 20px;max-width:1100px;margin:auto}
+h2{font-size:clamp(29px,6vw,43px);color:#ff9fc8;margin-bottom:20px}
+p{font-size:18px;line-height:1.8}
+.sub{max-width:720px;margin:0 auto 25px;color:#f2d9ec}
+.hidden{display:none!important}
+.card{
+background:#ffffff12;max-width:780px;margin:25px auto;padding:30px;
+border:1px solid #ffffff30;border-radius:25px;
+box-shadow:0 10px 40px #0003;backdrop-filter:blur(10px)
 }
-
-section {
-    padding: 90px 20px;
-    min-height: 65vh;
+.cake{font-size:100px;margin:20px;animation:bounce 2s infinite}
+@keyframes bounce{50%{transform:translateY(-13px)}}
+.gallery{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:17px;max-width:950px;margin:30px auto
 }
-
-h2 {
-    font-size: clamp(30px,6vw,45px);
-    color: #d63384;
-    margin-bottom: 25px;
+.gallery img{
+width:100%;height:260px;object-fit:cover;border-radius:20px;
+border:5px solid white;box-shadow:0 8px 25px #0004;
+transition:.3s;cursor:pointer
 }
-
-p {
-    font-size: 19px;
-    line-height: 1.8;
+.gallery img:hover{transform:scale(1.04) rotate(1deg)}
+.letter{
+background:#fff7fb;color:#783755;padding:30px;border-radius:20px;
+line-height:2;font-size:18px;max-width:750px;margin:25px auto
 }
-
-.hidden {
-    display: none !important;
+.final-heart{font-size:95px;animation:heartbeat 1.2s infinite}
+@keyframes heartbeat{50%{transform:scale(1.18)}}
+.float{
+position:fixed;bottom:-40px;pointer-events:none;
+animation:rise 7s linear forwards;z-index:50
 }
-
-.card {
-    background: #ffffffc9;
-    max-width: 750px;
-    margin: 30px auto;
-    padding: 35px;
-    border-radius: 30px;
-    box-shadow: 0 10px 40px #c66a9b25;
-    backdrop-filter: blur(10px);
+@keyframes rise{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
 }
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 18px;
-    max-width: 900px;
-    margin: 35px auto;
+.music{position:fixed;bottom:15px;right:12px;z-index:60}
+.music button{font-size:13px;padding:12px 16px}
+footer{padding:35px;line-height:1.8;color:#e9c9e0}
+.reveal{
+display:none;background:#ffffff15;padding:22px;border-radius:18px;
+margin:18px auto;max-width:700px;line-height:1.8
 }
-
-.gallery img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 20px;
-    border: 6px solid white;
-    box-shadow: 0 8px 25px #b95a8b44;
-    transition: .4s;
-    cursor: pointer;
+.reveal.show{display:block;animation:appear .4s}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+.envelopes{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:12px;max-width:850px;margin:25px auto
 }
-
-.gallery img:hover {
-    transform: scale(1.05) rotate(2deg);
+.envelopes button{min-height:85px;line-height:1.5}
+.reason{font-size:23px;min-height:75px;display:grid;place-items:center;line-height:1.6}
+.counter{font-size:45px;color:#ffacd0;margin:20px}
+.pill{
+display:inline-block;border:1px solid #ffffff40;border-radius:30px;
+padding:7px 14px;color:#ffc4df;font-size:13px;margin-bottom:18px
 }
-
-.cake {
-    font-size: 100px;
-    margin: 25px;
-    animation: bounce 2s infinite;
+#photoModal{
+display:none;position:fixed;inset:0;background:#090511ed;
+z-index:100;align-items:center;justify-content:center;padding:20px
 }
-
-@keyframes bounce {
-    50% { transform: translateY(-15px); }
-}
-
-.letter {
-    background: #fffafc;
-    padding: 35px;
-    border-radius: 20px;
-    line-height: 2;
-    font-size: 19px;
-    max-width: 750px;
-    margin: auto;
-    box-shadow: 0 10px 35px #c66a9b30;
-}
-
-.final-heart {
-    font-size: 100px;
-    animation: heartbeat 1.2s infinite;
-}
-
-@keyframes heartbeat {
-    50% { transform: scale(1.2); }
-}
-
-.float {
-    position: fixed;
-    bottom: -40px;
-    pointer-events: none;
-    animation: rise 8s linear forwards;
-    z-index: 10;
-}
-
-@keyframes rise {
-    to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
-}
-
-.music {
-    position: fixed;
-    bottom: 20px;
-    right: 15px;
-    z-index: 20;
-}
-
-.music button {
-    font-size: 14px;
-    padding: 13px 18px;
-}
-
-footer {
-    padding: 35px;
-}
-
-@media(max-width:650px) {
-    .gallery {
-        grid-template-columns: 1fr;
-        max-width: 350px;
-    }
-
-    .gallery img {
-        height: 350px;
-    }
-
-    .card {
-        padding: 22px;
-    }
-
-    section {
-        padding: 65px 15px;
-    }
+#photoModal img{max-width:95%;max-height:85vh;border-radius:15px}
+#photoModal button{position:absolute;top:15px;right:15px}
+.small{font-size:13px;color:#e4c9e1}
+@media(max-width:650px){
+.gallery{grid-template-columns:1fr;max-width:350px}
+.gallery img{height:330px}
+.card{padding:22px}
+section{padding:60px 15px}
 }
 </style>
 </head>
@@ -202,302 +121,56 @@ footer {
 <body>
 
 <!-- OPENING -->
-
-<div class="hero">
-
+<header class="hero">
 <p>✨ A beautiful soul was born today ✨</p>
-
 <h1>Tashu ❤️</h1>
-
 <p>
 Today is not an ordinary day...<br>
 It's the birthday of my favourite person.
 </p>
-
-<button onclick="openSurprise()">
-Open Your Surprise 💗
-</button>
-
+<p>Happy Birthday, my love! 💗</p>
+<button onclick="openSurprise()">Open Your Surprise 💗</button>
 <p>Made with love by Musaib</p>
-
-</div>
-
-<!-- SURPRISE CONTENT -->
+</header>
 
 <div id="surprise" class="hidden">
 
+<!-- 1. BIRTHDAY CAKE -->
 <section>
-
+<span class="pill">SURPRISE 01 · YOUR BIRTHDAY CAKE</span>
 <div class="card">
-
-<div class="cake">🎂</div>
-
+<div class="cake" id="cake">🎂</div>
 <h2>Happy Birthday My Tashu!</h2>
-
-<p>
-If I could make one wish today,
-it would be to be beside you,
+<p class="sub">
+If I could make one wish today, it would be to be beside you,
 hold your hand and celebrate this beautiful day.
 </p>
-
-<p>
-Even though we are far apart,
-my heart is always with you.
-</p>
-
-<button onclick="blowCandles()">
-Blow Your Candles 🕯️
-</button>
-
-<p id="wish"></p>
-
+<button onclick="blowCandles()">Blow Your Candles 🕯️</button>
+<p id="cakeWish"></p>
 </div>
-
 </section>
 
-<!-- MEMORIES -->
-
+<!-- 2. DISTANCE -->
 <section>
-
-<h2>Our Beautiful Memories 📸</h2>
-
-<p>Every picture has a story, and every story has you.</p>
-
-<div class="gallery">
-
-<img src="assets/aasets/photo1.jpeg" alt="Our memory 1">
-
-<img src="assets/aasets/photo2.jpeg" alt="Our memory 2">
-
-<img src="assets/aasets/photo3.jpeg" alt="Our memory 3">
-
-<img src="assets/aasets/photo4.jpeg" alt="Our memory 4">
-
-<img src="assets/aasets/photo5.jpeg" alt="Our memory 5">
-
-
-</div>
-
-</section>
-
-<!-- REASONS -->
-
-<section>
-
-<h2>Why You're So Special ❤️</h2>
-
+<span class="pill">SURPRISE 02 · DISTANCE MEANS NOTHING</span>
+<h2>Miles Apart, Hearts Together 🌍</h2>
 <div class="card">
-
-<p>🌸 Your smile makes my world beautiful.</p>
-
-<p>🦋 You make ordinary moments magical.</p>
-
-<p>🌙 You are my favourite thought.</p>
-
-<p>💕 You make me feel lucky every day.</p>
-
-<p>❤️ There is nobody quite like you.</p>
-
-</div>
-
-</section>
-
-<!-- LOVE LETTER -->
-
-<section>
-
-<h2>A Letter From My Heart 💌</h2>
-
-<div class="letter">
-
-My dearest Tashu,
-
-<br><br>
-
-Happy Birthday, my love! ❤️
-
-I wish I could be there beside you today.
-I wish I could see your beautiful smile,
-give you flowers and hold your hand.
-
-<br><br>
-
-Sometimes distance feels difficult,
-especially on special days like this.
-But no matter how many kilometres
-separate us, you will always have
-a special place in my heart.
-
-<br><br>
-
-Thank you for being part of my life.
-Thank you for the smiles, the memories,
-the little moments and everything
-that makes you special.
-
-<br><br>
-
-I hope this new year brings you
-happiness, success, peace and all
-the beautiful things you deserve.
-
-<br><br>
-
-One day, I don't want to celebrate
-your birthday through a screen.
-I want to be there, right beside you.
-
-<br><br>
-
-Until that day, remember that
-someone is always cheering for you.
-
-<br><br>
-
-I LOVE YOU, TASHU! ❤️
-
-<br><br>
-
-Forever yours,<br>
-<strong>Musaib ❤️</strong>
-
-</div>
-
-</section>
-
-<!-- FINAL SURPRISE -->
-
-<section>
-
-<div class="card">
-
-<div class="final-heart">❤️</div>
-
-<h2>One Last Surprise</h2>
-
+<div class="counter">∞ ❤️ ∞</div>
 <p>
-Close your eyes for a moment.
-Imagine the biggest birthday hug from me.
+No matter how far away you are, you are always close to my heart.
+One sky above us, one love between us.
 </p>
-
-<button onclick="finalSurprise()">
-Click For Your Hug 🤗
-</button>
-
-<h2 id="final"></h2>
-
+<p style="margin-top:15px;color:#ffb6d5">
+Distance separates places, never hearts.
+</p>
 </div>
-
 </section>
 
-</div>
-
-<footer>
-Made with endless love by Musaib ❤️
-<br>
-Happy Birthday Tashu!
-</footer>
-
-<!-- MUSIC -->
-
-<audio id="song" loop preload="auto">
-<source src="assets/aasets/Audio%20mp3.mpeg" type="audio/mpeg">
-</audio>
-
-<div class="music">
-<button onclick="toggleMusic()" id="musicBtn">
-♫ Play Music
-</button>
-</div>
-
-<script>
-
-function openSurprise() {
-
-document.getElementById("surprise")
-.classList.remove("hidden");
-
-document.getElementById("surprise")
-.scrollIntoView({behavior:"smooth"});
-
-hearts(30);
-
-}
-
-function blowCandles() {
-
-document.querySelector(".cake").innerHTML = "🍰";
-
-document.getElementById("wish").innerHTML =
-"✨ May all your dreams come true, my Tashu! ❤️";
-
-hearts(30);
-
-}
-
-function finalSurprise() {
-
-document.getElementById("final").innerHTML =
-"I LOVE YOU TASHU! ❤️🥹<br>Sending you a million hugs!";
-
-hearts(50);
-
-}
-
-function hearts(count) {
-
-const symbols = ["❤️","💗","💕","🦋","🌸","✨"];
-
-for(let i=0;i<count;i++) {
-
-let h = document.createElement("div");
-
-h.className = "float";
-
-h.innerHTML =
-symbols[Math.floor(Math.random()*symbols.length)];
-
-h.style.left = Math.random()*100+"vw";
-
-h.style.fontSize =
-(20+Math.random()*25)+"px";
-
-h.style.animationDuration =
-(4+Math.random()*5)+"s";
-
-document.body.appendChild(h);
-
-setTimeout(()=>h.remove(),9000);
-
-}
-
-}
-
-function toggleMusic() {
-
-const song = document.getElementById("song");
-const btn = document.getElementById("musicBtn");
-
-if(song.paused) {
-
-song.play().then(()=>{
-btn.innerHTML = "♫ Pause Music";
-}).catch(()=>{
-btn.innerHTML = "Music unavailable";
-});
-
-} else {
-
-song.pause();
-btn.innerHTML = "♫ Play Music";
-
-}
-
-}
-
-setInterval(()=>hearts(2),2000);
-
-</script>
-
-</body>
-</html>
+<!-- 3. MUSIC -->
+<section>
+<span class="pill">SURPRISE 03 · OUR SPECIAL SONG</span>
+<h2>A Song For You 🎧</h2>
+<div class="card">
+<div style="font-size:60px">🎶 💗 🎶</div>
+<p>Every song feels more beautiful when it reminds me of you.</p>
+<p class="small">Press
